@@ -165,7 +165,7 @@ export function ExpensesTab({ tourId }: ExpensesTabProps) {
               </div>
             </div>
             <div>
-              <Button type="submit" variant="success">
+              <Button type="submit" variant="default">
                 Add Expense
               </Button>
             </div>

@@ -314,9 +314,9 @@ function MobilePersonCard({ person, isAdmin, onUpdatePayment, onDelete }: any) {
       <div className="mt-4 flex items-center justify-between">
         <div>
           {person.linkedUserId ? (
-            <Badge variant="blue">User</Badge>
+            <Badge variant="default">User</Badge>
           ) : (
-            <Badge variant="gray">Guest</Badge>
+            <Badge variant="destructive">Guest</Badge>
           )}
         </div>
         <div className="flex items-center gap-3">
@@ -330,7 +330,7 @@ function MobilePersonCard({ person, isAdmin, onUpdatePayment, onDelete }: any) {
                 max={person.totalAmount}
                 min={0}
               />
-              <Button onClick={handleSave} variant="success" size="sm">
+              <Button onClick={handleSave} variant="default" size="sm">
                 Save
               </Button>
               <Button

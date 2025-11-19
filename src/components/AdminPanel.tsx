@@ -3,6 +3,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { api } from "../../convex/_generated/api";
 import { Id } from "../../convex/_generated/dataModel";
+import { Badge, Button, Card, Input } from "./ui";
 
 export function AdminPanel() {
   const [showCreateForm, setShowCreateForm] = useState(false);
@@ -169,7 +170,7 @@ export function AdminPanel() {
               </div>
             </div>
             <div>
-              <Button type="submit" variant="success">
+              <Button type="submit" variant="default">
                 Create User
               </Button>
             </div>
@@ -210,7 +211,7 @@ export function AdminPanel() {
 
               <div className="mt-3 flex items-center justify-between">
                 <div>
-                  <Badge variant={user.isActive ? "green" : "red"}>
+                  <Badge variant={user.isActive ? "default" : "destructive"}>
                     {user.isActive ? "Active" : "Inactive"}
                   </Badge>
                 </div>
@@ -304,7 +305,7 @@ export function AdminPanel() {
                     </select>
                   </td>
                   <td className="px-6 py-4 whitespace-nowrap">
-                    <Badge variant={user.isActive ? "green" : "red"}>
+                    <Badge variant={user.isActive ? "default" : "destructive"}>
                       {user.isActive ? "Active" : "Inactive"}
                     </Badge>
                   </td>

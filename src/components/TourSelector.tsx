@@ -143,7 +143,7 @@ export function TourSelector({
             />
           </div>
           <div>
-            <Button type="submit" variant="success">
+            <Button type="submit" variant="default">
               Create Tour
             </Button>
           </div>

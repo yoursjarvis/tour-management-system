@@ -19,18 +19,19 @@ module.exports = {
         hover: "0 2px 8px rgba(0, 0, 0, 0.12)",
       },
       colors: {
-        primary: {
-          DEFAULT: "#4F46E5",
-          hover: "#4338CA",
-        },
-        secondary: {
-          DEFAULT: "#6B7280",
-          hover: "#4B5563",
-        },
-        accent: {
-          DEFAULT: "#8B5CF6",
-          hover: "#7C3AED",
-        },
+        // Map shadcn-style design tokens to CSS variables so utility classes like
+        // `bg-primary`, `text-primary-foreground`, `bg-destructive`,
+        // `text-destructive-foreground` resolve to the proper colors.
+        primary: "hsl(var(--primary))",
+        "primary-foreground": "hsl(var(--primary-foreground))",
+        secondary: "hsl(var(--secondary))",
+        "secondary-foreground": "hsl(var(--secondary-foreground))",
+        accent: "hsl(var(--accent))",
+        "accent-foreground": "hsl(var(--accent-foreground))",
+        destructive: "hsl(var(--destructive))",
+        "destructive-foreground": "hsl(var(--destructive-foreground))",
+        muted: "hsl(var(--muted))",
+        "muted-foreground": "hsl(var(--muted-foreground))",
         // design token aliases (use CSS variables defined in src/index.css)
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -39,9 +40,6 @@ module.exports = {
         foreground: "hsl(var(--foreground))",
         card: "hsl(var(--card))",
         popover: "hsl(var(--popover))",
-        muted: "hsl(var(--muted))",
-        primaryForeground: "hsl(var(--primary-foreground))",
-        accentForeground: "hsl(var(--accent-foreground))",
       },
       spacing: {
         "form-field": "16px",

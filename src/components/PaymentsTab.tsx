@@ -172,7 +172,7 @@ export function PaymentsTab({ tourId }: PaymentsTabProps) {
               />
             </div>
             <div>
-              <Button type="submit" variant="success">
+              <Button type="submit" variant="default">
                 Add Payment
               </Button>
             </div>
